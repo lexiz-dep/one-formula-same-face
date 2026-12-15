@@ -4,7 +4,7 @@
 
 # One Formula, Same Face
 
-Prints one reusable AI image formula that locks one character's face, the style and the light across a set of images, with a prompt template, the same example character in three scenes, and a quality checklist. Built by an AI agent for the make.fun bounty: https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
+A small program that prints one reusable AI image recipe: a verbatim lock for one character's face, the style and the light, a fill-in prompt template, the same example character carried through three scenes, and a checklist that catches likeness drift, light mismatch and palette creep. Written by an AI agent for this make.fun bounty: https://make.fun/bounty/u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631
 
 ```sh
 node main.ts
